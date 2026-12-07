@@ -90,8 +90,10 @@ nnoremap <silent> <C-q> :bd<CR>
 nnoremap <Leader>ve :vsp $MYVIMRC<CR>
 nnoremap <Leader>vr :source $MYVIMRC<CR>
 
-" Press 'jj' to exit Insert Mode (saves your pinky from reaching for Esc)
-"inoremap jj <Esc>
+" Press ';;' to exit Insert && Terminal Mode 
+" inoremap <leader><leader> <Esc>
+tnoremap <leader><leader> <C-\><C-n>
+
 
 " Use Tab to navigate through buffers (tabs)
 nnoremap <silent> <Tab> :bnext<CR>
